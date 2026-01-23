@@ -27,8 +27,8 @@ jobs:
         run: |
           ls -la
           git --version    
-          git clone -b r.1.1 https://${{ secrets.REPO_USER }}:${{ secrets.MIG_TOKEN }}@gitlab.fbk.eu/st/project/micro-id-gym/mig2.0/mig-saas.git .
-          git config --global url."https://${{ secrets.REPO_USER }}:${{ secrets.MIG_TOKEN }}@gitlab.fbk.eu/".insteadOf "git@gitlab.fbk.eu:"
+          git clone -b r2.0 https://federico.lucca:glpat-ofzsOoEq0YdrFcA49Qj1fW86MQp1OjJnOQk.01.0z0v6clr3@gitlab.fbk.eu/st/project/micro-id-gym/mig2.0/mig-saas.git .
+          git config --global url."https://federico.lucca:glpat-ofzsOoEq0YdrFcA49Qj1fW86MQp1OjJnOQk.01.0z0v6clr3@gitlab.fbk.eu/".insteadOf "git@gitlab.fbk.eu:"
           git submodule sync --recursive
           git submodule update --init --recursive
           ls -la
